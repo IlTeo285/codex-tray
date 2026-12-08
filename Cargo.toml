@@ -1,0 +1,21 @@
+[package]
+name = "codex-tray"
+version = "0.2.1"
+edition = "2024"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+tempfile = "3"
+toml_edit = "0.25"
+url = "2"
+dirs = "7.0.0"
+gpui = { version = "0.2.2", default-features = false }
+async-channel = "2.5"
+raw-window-handle = "0.6"
+tray-icon = { version = "0.24.2", default-features = false }
+single-instance = "0.3.3"
+toml = "1.2"
+windows-sys = { version = "0.101.0", features = ["Win32_Security_Cryptography", "Win32_System_LibraryLoader", "Win32_Graphics_Gdi", "Win32_UI_HiDpi", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"] }
+
+[build-dependencies]
+winresource = "0.1.34"
